@@ -1,0 +1,8 @@
+breaks,phases,BIC,rmse_kt,break_times_utc,BIC_above_best,chosen
+0,1,256.0,43.5,,148.5,False
+1,2,154.0,8.3,07 Nov 12:00,46.5,False
+2,3,143.3,6.4,"04 Nov 12:00, 07 Nov 06:00",35.8,False
+3,4,132.2,4.9,"04 Nov 12:00, 06 Nov 12:00, 07 Nov 12:00",24.7,False
+4,5,115.5,3.4,"04 Nov 12:00, 06 Nov 12:00, 07 Nov 18:00, 08 Nov 18:00",8.0,False
+5,6,111.3,2.9,"04 Nov 12:00, 06 Nov 12:00, 07 Nov 18:00, 08 Nov 18:00, 10 Nov 18:00",3.8,True
+6,7,107.5,2.4,"04 Nov 12:00, 05 Nov 12:00, 06 Nov 00:00, 07 Nov 18:00, 08 Nov 18:00, 10 Nov 18:00",0.0,False

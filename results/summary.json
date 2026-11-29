@@ -1,0 +1,301 @@
+{
+  "data_source": "ibtracs_v04r01_main",
+  "journey": {
+    "First position (UTC)": "2013-11-03 06:00:00",
+    "Last position (UTC)": "2013-11-11 06:00:00",
+    "Days tracked": "8.0",
+    "Track length (km)": "6068",
+    "Peak wind (kt)": "170",
+    "Peak wind (km/h)": "315",
+    "Peak time (UTC)": "2013-11-07 12:00:00",
+    "Distance to the Philippine coast when peak first reached (km)": "313",
+    "Distance to the Philippine coast at the last peak-strength position (km)": "109",
+    "Days at super typhoon strength (130+ kt)": "2.75",
+    "Largest 24 h strengthening (kt)": "60",
+    "Largest 24 h weakening (kt)": "50",
+    "Closest to the Philippine coast (km)": "6",
+    "Wind when closest to the Philippine coast (kt)": "165",
+    "Lowest pressure (hPa)": "895",
+    "First landfall (Guiuan, Eastern Samar, UTC)": "2013-11-07 20:40:00",
+    "Wind at the position before landfall (kt)": "170 (2.7 h before)",
+    "Wind at the position after landfall (kt)": "165 (3.3 h after)",
+    "Forward speed on the final approach (km/h)": "39"
+  },
+  "par_window": {
+    "first_position_inside_utc": "2013-11-06 18:00:00",
+    "last_position_inside_utc": "2013-11-09 00:00:00",
+    "positions_inside": "10"
+  },
+  "ace_total": 38.2,
+  "ace_inside_par_pct": 58.7,
+  "phases": [
+    {
+      "phase": "1",
+      "start_utc": "2013-11-03 06:00:00",
+      "end_utc": "2013-11-04 12:00:00",
+      "hours": "30",
+      "wind_start_kt": "25",
+      "wind_end_kt": "42",
+      "rate_kt_per_day": "13.2",
+      "label": "strengthening",
+      "ace": "0.5",
+      "closest_to_coast_km": "2443",
+      "ace_share_pct": "1.0"
+    },
+    {
+      "phase": "2",
+      "start_utc": "2013-11-04 12:00:00",
+      "end_utc": "2013-11-06 12:00:00",
+      "hours": "48",
+      "wind_start_kt": "42",
+      "wind_end_kt": "149",
+      "rate_kt_per_day": "53.7",
+      "label": "rapid strengthening",
+      "ace": "9.1",
+      "closest_to_coast_km": "1048",
+      "ace_share_pct": "24.0"
+    },
+    {
+      "phase": "3",
+      "start_utc": "2013-11-06 12:00:00",
+      "end_utc": "2013-11-07 18:00:00",
+      "hours": "30",
+      "wind_start_kt": "149",
+      "wind_end_kt": "172",
+      "rate_kt_per_day": "18.6",
+      "label": "strengthening",
+      "ace": "13.1",
+      "closest_to_coast_km": "108",
+      "ace_share_pct": "34.0"
+    },
+    {
+      "phase": "4",
+      "start_utc": "2013-11-07 18:00:00",
+      "end_utc": "2013-11-08 18:00:00",
+      "hours": "24",
+      "wind_start_kt": "172",
+      "wind_end_kt": "119",
+      "rate_kt_per_day": "-53.4",
+      "label": "rapid weakening",
+      "ace": "8.0",
+      "closest_to_coast_km": "5",
+      "ace_share_pct": "21.0"
+    },
+    {
+      "phase": "5",
+      "start_utc": "2013-11-08 18:00:00",
+      "end_utc": "2013-11-10 18:00:00",
+      "hours": "48",
+      "wind_start_kt": "119",
+      "wind_end_kt": "71",
+      "rate_kt_per_day": "-24.0",
+      "label": "weakening",
+      "ace": "6.9",
+      "closest_to_coast_km": "209",
+      "ace_share_pct": "18.0"
+    },
+    {
+      "phase": "6",
+      "start_utc": "2013-11-10 18:00:00",
+      "end_utc": "2013-11-11 06:00:00",
+      "hours": "12",
+      "wind_start_kt": "71",
+      "wind_end_kt": "46",
+      "rate_kt_per_day": "-50.5",
+      "label": "rapid weakening",
+      "ace": "0.6",
+      "closest_to_coast_km": "1387",
+      "ace_share_pct": "2.0"
+    }
+  ],
+  "champi_phases": [
+    {
+      "phase": "1",
+      "start_utc": "2026-10-14 12:00:00",
+      "end_utc": "2026-10-16 06:00:00",
+      "hours": "42",
+      "wind_start_kt": "26",
+      "wind_end_kt": "46",
+      "rate_kt_per_day": "11.4",
+      "label": "strengthening",
+      "ace": "0.7",
+      "closest_to_coast_km": "3561",
+      "ace_share_pct": "1.0"
+    },
+    {
+      "phase": "2",
+      "start_utc": "2026-10-16 06:00:00",
+      "end_utc": "2026-10-17 12:00:00",
+      "hours": "30",
+      "wind_start_kt": "46",
+      "wind_end_kt": "121",
+      "rate_kt_per_day": "59.7",
+      "label": "rapid strengthening",
+      "ace": "4.4",
+      "closest_to_coast_km": "2859",
+      "ace_share_pct": "9.0"
+    },
+    {
+      "phase": "3",
+      "start_utc": "2026-10-17 12:00:00",
+      "end_utc": "2026-10-21 06:00:00",
+      "hours": "90",
+      "wind_start_kt": "121",
+      "wind_end_kt": "153",
+      "rate_kt_per_day": "8.8",
+      "label": "strengthening",
+      "ace": "28.6",
+      "closest_to_coast_km": "913",
+      "ace_share_pct": "61.0"
+    },
+    {
+      "phase": "4",
+      "start_utc": "2026-10-21 06:00:00",
+      "end_utc": "2026-10-22 12:00:00",
+      "hours": "30",
+      "wind_start_kt": "153",
+      "wind_end_kt": "95",
+      "rate_kt_per_day": "-46.7",
+      "label": "rapid weakening",
+      "ace": "7.3",
+      "closest_to_coast_km": "420",
+      "ace_share_pct": "16.0"
+    },
+    {
+      "phase": "5",
+      "start_utc": "2026-10-22 12:00:00",
+      "end_utc": "2026-10-23 12:00:00",
+      "hours": "24",
+      "wind_start_kt": "95",
+      "wind_end_kt": "102",
+      "rate_kt_per_day": "6.5",
+      "label": "strengthening",
+      "ace": "3.8",
+      "closest_to_coast_km": "77",
+      "ace_share_pct": "8.0"
+    },
+    {
+      "phase": "6",
+      "start_utc": "2026-10-23 12:00:00",
+      "end_utc": "2026-10-24 12:00:00",
+      "hours": "24",
+      "wind_start_kt": "102",
+      "wind_end_kt": "46",
+      "rate_kt_per_day": "-55.4",
+      "label": "rapid weakening",
+      "ace": "1.9",
+      "closest_to_coast_km": "48",
+      "ace_share_pct": "4.0"
+    }
+  ],
+  "growth_curve_contest": [
+    {
+      "model": "Logistic",
+      "parameters": "3",
+      "ceiling_kt": "170.6",
+      "first_plateau_kt": "nan",
+      "growth_rate_per_day": "1.729",
+      "midpoint_day": "2.3",
+      "shape_nu": "nan",
+      "second_surge_day": "nan",
+      "second_surge_rate_per_day": "nan",
+      "fastest_growth_kt_per_day": "62.9",
+      "rmse_kt": "3.01",
+      "AICc": "50.76",
+      "delta_AICc": "0.0",
+      "akaike_weight": "0.854"
+    },
+    {
+      "model": "Richards",
+      "parameters": "4",
+      "ceiling_kt": "169.2",
+      "first_plateau_kt": "nan",
+      "growth_rate_per_day": "1.856",
+      "midpoint_day": "2.33",
+      "shape_nu": "1.157",
+      "second_surge_day": "nan",
+      "second_surge_rate_per_day": "nan",
+      "fastest_growth_kt_per_day": "63.9",
+      "rmse_kt": "3.0",
+      "AICc": "54.5",
+      "delta_AICc": "3.74",
+      "akaike_weight": "0.132"
+    },
+    {
+      "model": "Two-stage logistic",
+      "parameters": "6",
+      "ceiling_kt": "170.3",
+      "first_plateau_kt": "158.7",
+      "growth_rate_per_day": "1.62",
+      "midpoint_day": "2.27",
+      "shape_nu": "nan",
+      "second_surge_day": "2.5",
+      "second_surge_rate_per_day": "30.0",
+      "fastest_growth_kt_per_day": "139.3",
+      "rmse_kt": "2.59",
+      "AICc": "59.4",
+      "delta_AICc": "8.64",
+      "akaike_weight": "0.011"
+    },
+    {
+      "model": "Gompertz",
+      "parameters": "3",
+      "ceiling_kt": "190.0",
+      "first_plateau_kt": "nan",
+      "growth_rate_per_day": "0.929",
+      "midpoint_day": "2.06",
+      "shape_nu": "nan",
+      "second_surge_day": "nan",
+      "second_surge_rate_per_day": "nan",
+      "fastest_growth_kt_per_day": "56.4",
+      "rmse_kt": "4.12",
+      "AICc": "62.03",
+      "delta_AICc": "11.27",
+      "akaike_weight": "0.003"
+    }
+  ],
+  "arrival_size_pressure": {
+    "Haiyan": {
+      "time_utc": "2013-11-08 00:00:00",
+      "wind_kt": "165",
+      "pressure_hpa": "899",
+      "gale_zone_diameter_km": "458",
+      "eyewall_radius_km": "28",
+      "distance_to_coast_km": "6"
+    },
+    "Champi": {
+      "time_utc": "2026-10-23 18:00:00",
+      "wind_kt": "95",
+      "pressure_hpa": "951",
+      "gale_zone_diameter_km": "875",
+      "eyewall_radius_km": "37",
+      "distance_to_coast_km": "48"
+    }
+  },
+  "peak_vs_near_tacloban": {
+    "Peak (first reached)": {
+      "time_utc": "2013-11-07 12:00:00",
+      "local_time": "2013-11-07 20:00:00",
+      "wind_kt": "170",
+      "category": "Cat 5",
+      "pressure_hpa": "895",
+      "distance_km": "452"
+    },
+    "Strongest within 300 km of Tacloban": {
+      "time_utc": "2013-11-07 18:00:00",
+      "local_time": "2013-11-08 02:00:00",
+      "wind_kt": "170",
+      "category": "Cat 5",
+      "pressure_hpa": "895",
+      "distance_km": "219"
+    },
+    "Closest to Tacloban": {
+      "time_utc": "2013-11-08 00:00:00",
+      "local_time": "2013-11-08 08:00:00",
+      "wind_kt": "165",
+      "category": "Cat 5",
+      "pressure_hpa": "899",
+      "distance_km": "42"
+    }
+  }
+}
